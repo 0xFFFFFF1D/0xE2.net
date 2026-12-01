@@ -9,8 +9,9 @@ title: About
 | --- | --- |
 | *Name* | 0xE2, 0x000000E2, ~(0x000000E2) |
 | *Pronouns* | she/her |
-| *Interests* | Computer engineering, hardcore, etc. |
 | *Education* | Pursuing an undergraduate degree |
+
+I'm currently in the band *We're Not In Love So This Won't Work*.
 
 I recorded some terrible[^1] music with my friend Al back in 2024. You can
 find it [here](https://sgptu-61.bandcamp.com/).
